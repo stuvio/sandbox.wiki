@@ -39,7 +39,7 @@ In this guide, we will refer to the generative art applications as __generators_
 
 ### How does it work
 
-Affordable art is becoming increasingly popular and in particular art that is original or part of a limited edition set, rather than simply being a replica print. Generative art is a perfect compliment for this demand since each output from a generative system can be original whilst costing much less to produce than a traditional original artwork. Many artists creating generative work currently sell editions of their work as prints, though they are often limited to selling duplicates of a particular configuration or state of their generative application because of cost and logistics. There are notable exceptions to this, such as the [Written Images](http://writtenimages.net/) project, however Stuvio aims to build a larger scale and ongoing practice and community based around the idea of on-demand, one-off unique prints, with an added element of (tastefully constrained) customisation.
+Affordable art is becoming increasingly popular and in particular art that is original or part of a limited edition set, rather than simply being a replica print. Generative art is a perfect compliment for this demand since each output from a generative system can be original whilst costing much less to produce than a traditional original artwork. Many artists creating generative work currently sell editions of their work as prints, though they are often limited to selling duplicates of a particular configuration or state of their generative application because of cost and logistics. There are notable exceptions to this, such as the [Written Images](http://writtenimages.net/) project, however Stuvio aims to build a larger scale and ongoing practice and community based around the idea of on-demand, one-off unique prints, with an added element of (tastefully constrained) customization.
 
 The Stuvio model has a number of different threads to it, each of which are designed to cater for the various ways in which artists work, the tools they use and the conceptual needs of a particular piece. We'll enumerate these models here.
 
@@ -47,7 +47,7 @@ The Stuvio model has a number of different threads to it, each of which are desi
 
 Artists working with technologies that can run in a modern browser can deploy generators that are able to produce realtime (or near-realtime) visual feedback to a customer as they interact. Although the generation of an image can be asynchronous (taking longer than one frame to render) the customer is able to see the results of input to the system and the final composition before they order the print.
 
-Currently, Stuvio is designed to work with any generator that can render to an __SVG__, __Canvas 2D__ or __WebGL__ context. This makes it compatable with popular JavaScript frameworks and libraries such as Processing (JS), Paper, Three.js, Two.js, Pixi.js ASM and so on. We are working to support Flash and Unity in the near future.
+Currently, Stuvio is designed to work with any generator that can render to an __SVG__, __Canvas 2D__ or __WebGL__ context. This makes it compatible with popular JavaScript frameworks and libraries such as Processing (JS), Paper, Three.js, Two.js, Pixi.js ASM and so on. We are working to support Flash and Unity in the near future.
 
 #### Non-realtime
 
@@ -69,9 +69,9 @@ Editions are limited runs of a generator in order to produce an intentional scar
 
 _(Coming soon)_
 
-Some artists may choose to create generators that use genetic programming (based on evolutionary algorithms), or allow for an indefinitly increasing complexity as a generator runs. For such works, Stuvio will offer a unique model whereby a customer can bid any amount of money (above a minimum) in order to commision evolutionary generations or more generally speaking, CPU cycles. Thus, a £1000 output will have a higher inherant value than a £100 output, since it will have taken longer to generate, cost more money (server time) to produce and contain a higher degree of complexity / sophistication.
+Some artists may choose to create generators that use genetic programming (based on evolutionary algorithms), or allow for an indefinitely increasing complexity as a generator runs. For such works, Stuvio will offer a unique model whereby a customer can bid any amount of money (above a minimum) in order to commission evolutionary generations or more generally speaking, CPU cycles. Thus, a £1000 output will have a higher inherant value than a £100 output, since it will have taken longer to generate, cost more money (server time) to produce and contain a higher degree of complexity / sophistication.
 
-__As with all other models__, prints will ship with some extra materials (that can be determined by the artist) detailing the unique aspects of the print they now own; such as the settings, generation time, the probability of existance and so on. The aim being to enhance the customer's understanding and appreaciation of the system used to create the work and the individuality of their particular print.
+__As with all other models__, prints will ship with some extra materials (that can be determined by the artist) detailing the unique aspects of the print they now own; such as the settings, generation time, the probability of existance and so on. The aim being to enhance the customer's understanding and appreciation of the system used to create the work and the individuality of their particular print.
 
 ## FAQs
 
@@ -99,7 +99,7 @@ Yes, definitely! As long as it uses one of the [currently supported technologies
 
 We've partnered with a great print shop in London, which means that we're close by to make sure everything goes smoothly and to ensure that all your prints are perfect before they ship to customers. We will be using only the finest papers and inks - certified archival grade, acid free Hahnemühle FineArt paper. Genuine mould-made, heavy-weight (310gsm) matt finish and perfect for sophisticated, long lasting original prints.
 
-Our plan is to eventualy build a global network of trusted printers so that we can reduce overall shipping time, although to begin with it's important to us that we can personally ensure quality and therefor can work alongside the printer to produce the best possible output from the outset.
+Our plan is to eventually build a global network of trusted printers so that we can reduce overall shipping time, although to begin with it's important to us that we can personally ensure quality and therefor can work alongside the printer to produce the best possible output from the outset.
 
 ### How much money will I make on a print?
 
@@ -111,11 +111,11 @@ You'll get paid via Paypal on the 1st of the month, with a grace period of 30 da
 
 ### So how much should I charge for a print?
 
-Again, it's up to you and should reflect the work that's gone into the generator and what you as an artist want to get out of selling your work. Most importantly though, don't undervalue your work! What we're offering the customer is a one-of-a-kind, original and personalised artwork by talented artists in a growing art space, so it's fair to charge more than the average replica design print.
+Again, it's up to you and should reflect the work that's gone into the generator and what you as an artist want to get out of selling your work. Most importantly though, don't undervalue your work! What we're offering the customer is a one-of-a-kind, original and personalized artwork by talented artists in a growing art space, so it's fair to charge more than the average replica design print.
 
 ### Can I change the price of a print once my generator is live?
  
-Since you're in control of how much profit you make, it's fine if you want to change the price of a print after you've started selling. However it's important to respect any customers who have already bought a print and so therefor we don't recommend dropping the price by any significant amount (unless you wish to promote your generator with a temporarily discounted price.) In general, we would recommend sticking with your original price, unless it is prohibitivly expensive and as a consequence attracting no custom. We're happy to work with you when it comes to selecting a price.
+Since you're in control of how much profit you make, it's fine if you want to change the price of a print after you've started selling. However it's important to respect any customers who have already bought a print and so therefor we don't recommend dropping the price by any significant amount (unless you wish to promote your generator with a temporarily discounted price.) In general, we would recommend sticking with your original price, unless it is prohibitively expensive and as a consequence attracting no custom. We're happy to work with you when it comes to selecting a price.
 
 ### Which countries do you ship to?
 
@@ -123,7 +123,7 @@ We use Royal Mail, first class and so can ship to Europe within 3-5 business day
 
 ### Is my source code public?
 
-For artists creating realtime, browser based generators with JavaScript (or any language that compiles to JavaScript) it is of course not feasible to completely protect source code. That said, for those of you who are concerned with this aspect, we have gone to great lengths to make it as hard as possible for someone commited to the cause to gain access to your source. By not linking directly to source code (which will have been obfuscated to begin with) and adding further layers of key based encruption to the it, as well as some other smart tricks - it would take a lot of effort and skill to see any of your source code. We've gone way beyond the conventional techniques for deploying JavaScript applications and hope this will make your work as secure as possible. Many artists are happy for their source code to be visible and even choose to open source their work, but we wanted to have measures in place to accomodate those who would rather keep it a secret. That said, you are of course free to share the source code (see [Do I still own the rights to my work](#do-i-still-own-the-rights-to-my-work)) if you like and have full control over who uses it.
+For artists creating realtime, browser based generators with JavaScript (or any language that compiles to JavaScript) it is of course not feasible to completely protect source code. That said, for those of you who are concerned with this aspect, we have gone to great lengths to make it as hard as possible for someone committed to the cause to gain access to your source. By not linking directly to source code (which will have been obfuscated to begin with) and adding further layers of key based encryption to the it, as well as some other smart tricks - it would take a lot of effort and skill to see any of your source code. We've gone way beyond the conventional techniques for deploying JavaScript applications and hope this will make your work as secure as possible. Many artists are happy for their source code to be visible and even choose to open source their work, but we wanted to have measures in place to accommodate those who would rather keep it a secret. That said, you are of course free to share the source code (see [Do I still own the rights to my work](#do-i-still-own-the-rights-to-my-work)) if you like and have full control over who uses it.
 
 The techniques described above will not apply to non-realtime generators as they become available, since these will be running on our secure servers and therefor even with the right decompiler it would be impossible to gain access to the application.
 
@@ -133,11 +133,11 @@ Yes, completely! By selling work on Stuvio you are only allowing us to help you 
 
 The only thing we ask is that you let us know if you want to host your generator elsewhere with our UI, since we maintain that portion of the code. A link back to your work on Stuvio in that case would be ideal since it attributes that part of the code to us but more importantly lets you capture sales from interested fans.
 
-Finally, although Stuvio has a unique offering, if others do decide to follow our model and create another on-damand generative art print shop, we hope that you would choose to continue hosting your existing generators exclusively with us in order to maintain their value.
+Finally, although Stuvio has a unique offering, if others do decide to follow our model and create another on-demand generative art print shop, we hope that you would choose to continue hosting your existing generators exclusively with us in order to maintain their value.
 
 ### Can I still sell prints from my generator elsewhere?
 
-Please do - it's your work and so you're free to do anything you like with it. Ultimately, the reason for bringing artists together to sell work is to elevate the value of generative art and to add a unique degree of customisation via the platform. With that in mind, we would encourage consistancy with regards to selling your work and so if you choose to limit the editions of a generator on Stuvio, it's best not to sell versions of that artwork elsewhere. However, we know that many of you already sell prints and want you to continue reaping the benefits of that as much as possible! If you have prints from particular configurations of a non-limited edition generator that you wish to sell, on Stuvio or otherwise then we encourage you to do so.
+Please do - it's your work and so you're free to do anything you like with it. Ultimately, the reason for bringing artists together to sell work is to elevate the value of generative art and to add a unique degree of customization via the platform. With that in mind, we would encourage consistency with regards to selling your work and so if you choose to limit the editions of a generator on Stuvio, it's best not to sell versions of that artwork elsewhere. However, we know that many of you already sell prints and want you to continue reaping the benefits of that as much as possible! If you have prints from particular configurations of a non-limited edition generator that you wish to sell, on Stuvio or otherwise then we encourage you to do so.
 
 ### Will I have creative control over what I put on Stuvio?
 
@@ -145,7 +145,7 @@ Yes, 100%; but also we're here to help if you need as we will be accumulating da
 
 ### When are you launching?
 
-Very soon :) We still have a few logistical aspects to finalise and testing to do, but the core services are in place and so now is the perfect time to start building your generators, experimenting with ideas, porting old applications with the help of our [sandbox](https://github.com/stuvio/sandbox) and asking us any questions you need to.
+Very soon :) We still have a few logistical aspects to finalize and testing to do, but the core services are in place and so now is the perfect time to start building your generators, experimenting with ideas, porting old applications with the help of our [sandbox](https://github.com/stuvio/sandbox) and asking us any questions you need to.
 
 ### When do I need to have my generator ready?
 
